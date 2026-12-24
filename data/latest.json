@@ -1,7 +1,7 @@
 {
   "schema": 5,
   "region": "福建宁德",
-  "generated_at": "2026-12-24T10:37:48+08:00",
+  "generated_at": "2026-12-24T18:21:34+08:00",
   "history": [
     {
       "day": "2023-01-03",
@@ -713,9 +713,18 @@
       },
       "source": "official",
       "url": "https://fgw.fj.gov.cn/zfxxgkzl/zfxxgkml/yzdgkdqtxx/202611/t20261126_7255441.htm"
+    },
+    {
+      "day": "2026-12-24",
+      "p": {
+        "92": 7.76,
+        "95": 8.29
+      },
+      "source": "official",
+      "url": "https://fgw.fj.gov.cn/ztzl/fjswjj/cpygg/202612/t20261224_7272429.htm"
     }
   ],
-  "latest_official_day": "2026-11-26",
+  "latest_official_day": "2026-12-24",
   "official_index": "https://fgw.fujian.gov.cn/ztzl/fjswjj/cpygg/",
   "current": {
     "p": {
@@ -731,7 +740,7 @@
       "source": "极数本源",
       "url": "https://apizero.cn/aidocs/oil-price",
       "price_date": "2026-12-24",
-      "checked_at": "2026-12-24T10:37:48+08:00",
+      "checked_at": "2026-12-24T18:21:34+08:00",
       "region": "福建"
     }
   },
@@ -1274,14 +1283,14 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-24T10:37:48+08:00",
+    "checked_at": "2026-12-24T18:21:34+08:00",
     "index_ok": true,
     "link_count": 76,
     "source_count": 4,
     "source_errors": [],
-    "verified_count": 1,
-    "latest_official_day": "2026-11-26",
-    "latest_official_age_days": 28,
+    "verified_count": 2,
+    "latest_official_day": "2026-12-24",
+    "latest_official_age_days": 0,
     "api98_ok": true,
     "api98_source": "极数本源",
     "api_ok": true,
