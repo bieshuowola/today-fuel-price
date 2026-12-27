@@ -1,7 +1,7 @@
 {
   "schema": 5,
   "region": "福建宁德",
-  "generated_at": "2026-12-27T22:36:33+08:00",
+  "generated_at": "2026-12-28T03:45:59+08:00",
   "history": [
     {
       "day": "2023-01-03",
@@ -732,7 +732,7 @@
       "95": 8.29,
       "98": 9.79
     },
-    "asof": "2026-12-27",
+    "asof": "2026-12-28",
     "source": "98号第三方参考",
     "region": "福建宁德",
     "ref98": {
@@ -740,7 +740,7 @@
       "source": "极数本源",
       "url": "https://apizero.cn/aidocs/oil-price",
       "price_date": "2026-12-27",
-      "checked_at": "2026-12-27T22:36:33+08:00",
+      "checked_at": "2026-12-28T03:45:59+08:00",
       "region": "福建"
     }
   },
@@ -1304,17 +1304,17 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-27T22:36:33+08:00",
+    "checked_at": "2026-12-28T03:45:59+08:00",
     "index_ok": true,
     "link_count": 76,
     "source_count": 4,
     "source_errors": [],
     "verified_count": 2,
     "latest_official_day": "2026-12-24",
-    "latest_official_age_days": 3,
+    "latest_official_age_days": 4,
     "api98_ok": true,
     "api98_source": "极数本源",
     "api_ok": true,
-    "api_latest_asof": "2026-12-27"
+    "api_latest_asof": "2026-12-28"
   }
 }
